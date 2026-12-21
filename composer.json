@@ -20,9 +20,9 @@
         "amazeeio/drupal_integrations": "0.5.0",
         "composer/installers": "2.3.0",
         "cweagans/composer-patches": "2.0.0",
-        "drupal/core-composer-scaffold": "11.5.0",
-        "drupal/core-project-message": "11.5.0",
-        "drupal/core-recommended": "11.5.0",
+        "drupal/core-composer-scaffold": "11.5.1",
+        "drupal/core-project-message": "11.5.1",
+        "drupal/core-recommended": "11.5.1",
         "drupal/lagoon_logs": "3.1.0",
         "drush/drush": "13.8.1"
     },
@@ -70,6 +70,6 @@
         }
     },
     "require-dev": {
-        "drupal/core-dev": "11.5.0"
+        "drupal/core-dev": "11.5.1"
     }
 }
